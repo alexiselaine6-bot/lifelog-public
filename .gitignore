@@ -1,0 +1,12 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.log
+__pycache__/
+*.pyc
+*.bak*
+dashboard.html
+substances.json
+lifelog.db*
