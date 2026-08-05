@@ -1,6 +1,6 @@
 # lifelog
 
-Pulls the data you *already generate* — listening history, browser history,
+Pulls the data you already  — listening history, browser history,
 location, notes, git activity — into one queryable SQLite file. No new habits
 required. Every importer is standalone, appends to one table, and is safe to
 re-run: dedupe is enforced by a unique index, not by you remembering.
